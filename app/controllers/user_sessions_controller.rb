@@ -6,9 +6,9 @@ class UserSessionsController < ApplicationController
   def create				
     @user = User.find_by(email: params[:email])&.authenticate(params[:password])				
 				
-    if @user				
-      session[:user_id] = @user.id				
-      redirect_to root_path,success:t('user_sessions.create.success')			
+    if @user	
+      session[:user_id] = @user.id						
+      redirect_to boards_path,success:t('user_sessions.create.success')			
     else
       flash.now[:danger]=t('user_sessions.create.failure')				
       render :new,status: :unprocessable_entity				
