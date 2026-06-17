@@ -7,7 +7,6 @@ class BoardsController < ApplicationController
     @board = Board.new
   end # 
   
-  newの終わり
   def create
     @board = current_user.boards.build(board_params)
     if @board.save
@@ -23,4 +22,4 @@ class BoardsController < ApplicationController
   def board_params
     params.require(:board).permit(:title, :body)
   end
-end クラスの終わり
+end 
