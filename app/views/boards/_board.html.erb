@@ -20,6 +20,7 @@
           <li><i class="bi bi-person"></i><%= board.user.decorate.full_name %></li>
           <li><i class="bi bi-calendar"></i><%= l board.created_at, format: :short %></li>
         </ul>
+        <% # 以下の行を <%= board.body % > に修正します %>
         <p class="card-text"><%= board.body %></p>
       </div>
     </div>
