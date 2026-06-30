@@ -3,6 +3,7 @@ ja:
     models:
       user: "ユーザー"
       board: "掲示板"
+      comment: "コメント"
     attributes:
       user:
         email: "メールアドレス"
@@ -14,4 +15,5 @@ ja:
         title: "タイトル" # 👈 board の中に入れる（スペース8個）
         body: "本文"   # 👈 同上
         board_image: サムネイル
-
+      comment:
+        body: "本文"

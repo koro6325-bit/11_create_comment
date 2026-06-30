@@ -1,5 +1,6 @@
 ja:
   defaults:
+    post: 投稿
     flash_message:
       created: "%{item}を作成しました"
       not_created: "%{item}を作成出来ませんでした"
@@ -43,4 +44,7 @@ ja:
   boards: # 👈 users と同じ階層（スペース2個）に並べる
     new:
       title: "掲示板作成"
+    show:
+      title: 掲示板詳細
+    
 
